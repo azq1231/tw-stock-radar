@@ -1,7 +1,13 @@
 {
-  "last_checked": "2026-12-24T21:41:25+08:00",
-  "state": "error",
-  "tpex_daily_report_error": "522 Server Error: <none> for url: https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?response=json&date=115%2F12%2F24",
-  "message": "525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes",
-  "error_type": "HTTPError"
+  "last_checked": "2026-12-25T21:32:48+08:00",
+  "state": "latest_verified",
+  "tpex_date": "2026-12-24",
+  "tpex_source": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes",
+  "tpex_raw_rows": 900,
+  "twse_today_available": false,
+  "twse_shares_asof": "2026-12-24",
+  "twse_valid_rows": 1084,
+  "tpex_valid_rows": 870,
+  "verified_date": "2026-12-24",
+  "message": "今日兩市場收盤資料尚未全部公布；最近共同可驗證交易日 2026-12-24；上市發行股數出表日 2026-12-24"
 }
