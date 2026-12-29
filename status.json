@@ -1,13 +1,14 @@
 {
-  "last_checked": "2026-12-29T00:21:01+08:00",
-  "state": "latest_verified",
-  "tpex_date": "2026-12-28",
+  "last_checked": "2026-12-29T22:53:39+08:00",
+  "state": "ready",
+  "tpex_daily_report_error": "Response ended prematurely",
+  "tpex_date": "2026-12-29",
   "tpex_source": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes",
-  "tpex_raw_rows": 901,
-  "twse_today_available": false,
-  "twse_shares_asof": "2026-12-27",
-  "twse_valid_rows": 1078,
-  "tpex_valid_rows": 872,
-  "verified_date": "2026-12-28",
-  "message": "今日兩市場收盤資料尚未全部公布；最近共同可驗證交易日 2026-12-28；上市發行股數出表日 2026-12-27"
+  "tpex_raw_rows": 904,
+  "twse_today_available": true,
+  "twse_shares_asof": "2026-12-28",
+  "twse_valid_rows": 1083,
+  "tpex_valid_rows": 875,
+  "verified_date": "2026-12-29",
+  "message": "兩市場收盤行情已核對；上市發行股數出表日 2026-12-28"
 }
