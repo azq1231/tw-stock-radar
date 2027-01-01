@@ -286,7 +286,7 @@
       "market": "上市",
       "price": 4355.0,
       "pct": 3.444,
-      "cap": 569626147935,
+      "cap": 573195701910,
       "rank": 32
     },
     {
@@ -903,12 +903,12 @@
     }
   ],
   "total": 1946,
-  "updated": "2026-12-31T22:20:00+08:00",
-  "twse_shares_asof": "2026-12-30",
+  "updated": "2027-01-01T22:51:09+08:00",
+  "twse_shares_asof": "2026-12-31",
   "sources": [
     "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261231&type=ALLBUT0999",
     "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?response=json&date=115%2F12%2F31"
+    "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes"
   ],
   "market": "上市及上櫃普通股收盤資料，非盤中",
   "alerts5": 2
